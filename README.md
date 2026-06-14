@@ -1,5 +1,7 @@
 # ChronoGen — AI-Powered Timetable Generator
 
+🌐 **Live Demo:** [https://chronogen7.vercel.app](https://chronogen7.vercel.app)
+
 A full-stack web application that uses a **Genetic Algorithm** to generate optimized, conflict-free school/college timetables with advanced semester planning and holiday management.
 
 ## Problem Statement
@@ -57,7 +59,13 @@ chrono/
 └── start.bat
 ```
 
-## Prerequisites
+## Live Deployment
+
+- **Frontend**: Deployed on Vercel → [https://chronogen7.vercel.app](https://chronogen7.vercel.app)
+- **Backend**: Deployed on Render → [https://chronogen7.onrender.com](https://chronogen7.onrender.com)
+- **Database**: MongoDB Atlas (Cloud)
+
+## Local Development Prerequisites
 - Node.js >= 18
 - MongoDB running locally on port 27017
 
